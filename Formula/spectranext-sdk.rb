@@ -1,11 +1,11 @@
 class SpectranextSdk < Formula
   desc "SDK for developing Spectranext and Spectranet applications"
   homepage "https://github.com/spectranext/spectranext-sdk"
-  version "0.1.4"
+  version "2.1"
   license :cannot_represent
 
-  url "https://github.com/spectranext/spectranext-sdk/releases/download/0.1.4/spectranext-sdk-0.1.4-macos-arm64.tar.gz"
-  sha256 "ac095e3da69272a941c2c840cfb90ff47338130a30d7902117b47be63e1e533b"
+  url "https://github.com/spectranext/spectranext-sdk/releases/download/2.1/spectranext-sdk-2.1-macos-arm64.tar.gz"
+  sha256 "3134a0714f2bf4d697c13981eee9873641a20d3a2176433bc3a26e7837b8776b"
 
   depends_on "cmake"
   depends_on "python@3.14"
